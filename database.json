@@ -1,0 +1,19 @@
+{
+  "users": {
+    "967781818508@s.whatsapp.net": {
+      "name": "Owner",
+      "balance": 1000000,
+      "bank": 0,
+      "bankAccount": null,
+      "lastSalary": 0,
+      "lastInvest": 0,
+      "inventory": {}
+    }
+  },
+  "games": {},
+  "settings": {
+    "status": true,
+    "elite": [],
+    "disabledGroups": []
+  }
+}
